@@ -1,0 +1,95 @@
+Docker Control Panel Instructions
+
+Location:
+  /home/dan/docker-control-panel
+
+What this is:
+  Docker Control Panel is a standalone Tkinter desktop app for local Docker containers.
+  It uses the local docker CLI and does not need a browser or web server.
+
+Run manually:
+  cd /home/dan/docker-control-panel
+  python3 docker_control_panel.py
+
+Install:
+  cd /home/dan/docker-control-panel
+  ./install.sh
+
+After install, run from terminal:
+  docker-control-panel
+
+Launcher script:
+  /home/dan/docker-control-panel/launch_docker_control_panel.sh
+
+Local desktop launcher:
+  /home/dan/docker-control-panel/docker-control-panel.desktop
+
+Start on login:
+  The autostart entry is installed at:
+    /home/dan/.config/autostart/docker-control-panel.desktop
+
+Application menu launcher:
+  The desktop launcher is installed at:
+    /home/dan/.local/share/applications/docker-control-panel.desktop
+
+Container discovery:
+  On startup, the app runs:
+    python3 discover_containers.py --output containers.json
+
+  This searches local Docker containers and writes:
+    /home/dan/docker-control-panel/containers.json
+
+Expected pinned containers:
+  kokoro-tts
+  searxng
+  pgadmin
+  postgres
+  sillytavern
+  open-webui
+
+Main controls:
+  START
+  STOP
+  RESTART
+  PAUSE
+  UNPAUSE
+  LOGS
+  DETAILS
+
+Bulk controls:
+  REFRESH
+  START ALL STOPPED
+  STOP ALL RUNNING
+  AUTO
+
+Notes:
+  - The app uses the local docker CLI.
+  - Your user must be allowed to run Docker commands.
+  - Auto-refresh is quiet and only rebuilds rows when Docker data changes.
+  - The interface uses the dark green Atoll-style desktop layout.
+
+Install package:
+  A package zip is available at:
+    /home/dan/DPd Linux Apps/docker-control-panel-install-package.zip
+
+  To install from the package:
+    unzip docker-control-panel-install-package.zip
+    cd docker-control-panel
+    ./install.sh
+
+  The original zip you provided is preserved at:
+    /home/dan/DPd Linux Apps/docker-control-panel.zip
+
+If the app does not open:
+  1. Confirm Tkinter is installed:
+       python3 -c "import tkinter"
+
+  2. On Debian, Ubuntu, or Mint, install Tkinter if missing:
+       sudo apt install python3-tk
+
+  3. Confirm Docker is available:
+       docker ps
+
+  4. Run from terminal to see errors:
+       cd /home/dan/docker-control-panel
+       python3 docker_control_panel.py

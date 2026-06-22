@@ -1,0 +1,16 @@
+DPD Docker Console 0.1.0-alpha validation
+
+Factory result:
+
+FAKE HOME TEST PASSED
+VALIDATION PASSED
+PREP RELEASE PASSED
+
+Archive:
+
+/media/user/WORK/Workshop/DPD-Docker-Console/packaging/releases/DPD-Docker-Console-0.1.0-alpha.tar.gz
+
+Notes:
+
+This release installs user-local files only.
+Ready2Release freeze requires manual approval.

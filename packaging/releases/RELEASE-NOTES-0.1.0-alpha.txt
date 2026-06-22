@@ -1,0 +1,20 @@
+DPD Docker Console 0.1.0-alpha
+
+First Release Factory prepared alpha release.
+
+What it is:
+- Local Linux desktop control panel for selected Docker containers
+- Python 3 / Tkinter app
+- Installs per-user into ~/.local paths
+- Includes app menu launcher
+- Includes status and uninstall scripts
+
+Validation:
+- Archive built successfully
+- No old /home/dan paths in release archive
+- No /home/user, /media/user, or /mnt paths in release archive
+- Fake clean-home install test passed
+- DPD Release Factory validation passed
+
+Release status:
+Ready for manual Ready2Release freeze.

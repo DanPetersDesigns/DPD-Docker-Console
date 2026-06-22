@@ -1,0 +1,24 @@
+Docker Control Panel Package Contents
+
+Core app:
+  docker_control_panel.py
+  discover_containers.py
+
+Launchers:
+  launch_docker_control_panel.sh
+  docker-control-panel.desktop
+
+Installer:
+  install.sh
+
+Docs:
+  README.md
+  INSTRUCTIONS.txt
+  PACKAGE_CONTENTS.txt
+
+Generated install package:
+  /home/dan/DPd Linux Apps/docker-control-panel-install-package.zip
+
+Excluded from package:
+  __pycache__
+  containers.json

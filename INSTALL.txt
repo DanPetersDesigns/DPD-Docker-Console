@@ -1,0 +1,34 @@
+DPD Docker Console Install Notes
+
+Requirements:
+
+- Linux
+- Docker
+- Python 3
+- Python Tkinter
+
+Install dependency on Debian, Ubuntu, or Linux Mint:
+
+    sudo apt install python3 python3-tk
+
+Install the app:
+
+    ./install.sh
+
+Run from terminal:
+
+    docker-control-panel
+
+Installed files:
+
+    ~/.local/share/docker-control-panel
+    ~/.local/bin/docker-control-panel
+    ~/.local/share/applications/docker-control-panel.desktop
+
+Optional desktop launcher:
+
+    ~/Desktop/docker-control-panel.desktop
+
+Uninstall:
+
+    ./uninstall.sh

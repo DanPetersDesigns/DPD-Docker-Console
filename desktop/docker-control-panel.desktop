@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Docker Control Panel
+Icon=docker-control-panel
+Comment=Local Docker container control panel
+Exec=docker-control-panel
+Terminal=false
+Categories=System;Monitor;
+StartupNotify=false
